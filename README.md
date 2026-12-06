@@ -35,7 +35,7 @@
 
 
 ### Output:
-<img width="791" height="577" alt="Screenshot 2026-12-05 135620" src="https://github.com/user-attachments/assets/a6fd7e1b-0dd2-4685-a4e8-70c7403c1314" />
+<img width="1911" height="1012" alt="Screenshot 2026-12-06 133832" src="https://github.com/user-attachments/assets/3283932a-100b-491c-8a7f-43ea23c93369" />
 
 
 
